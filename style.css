@@ -1,0 +1,139 @@
+body{
+    margin :0px;
+    font-size: medium;
+    font-family: Arial, Helvetica, sans-serif;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    background-color: rgba(31, 30, 47, 0.993);
+    color: mintcream;
+    position: relative;
+    height: 100vh;
+}
+section{
+    border-radius: 30px;
+    border: solid rgb(155, 112, 207) 5px;
+    padding:30px;
+    min-width: 50%;
+    max-width: 80%;
+    min-height: 400px;
+    margin-top: 30px;
+    margin-bottom: 50px;
+    display: flex;
+    flex-direction: column;
+    margin-left: 20%;
+
+
+}
+#tasks-list{
+    list-style: none;
+    padding: 0px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 100%;
+    margin-left: 10%;
+    font-weight: 900;
+    gap: 10px;
+}
+.btn{
+    border-radius: 10px;
+    border: solid rgb(95, 60, 150) 2px;
+    color: rgb(95, 60, 150);
+    background-color:  rgba(10, 30, 47, 0.845);
+    font-size: medium;
+    width: 68px;
+    height: 32px;
+    font-weight: 800;
+    margin-left: 10px;
+}
+.btn:hover{
+    background-color: rgb(96, 43, 181);
+    color: rgba(107, 97, 255, 0.993);
+    cursor: pointer;
+}
+#input{
+    border-radius: 10px;
+    border: solid rgb(95, 60, 150) 2px;
+    color: rgb(166, 184, 241);
+    background-color:  rgba(10, 30, 47, 0.845);
+    outline: none;
+    font-size: medium;
+    width: 300px;
+    font-weight: 800;
+    padding:5px;
+}
+li{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+}
+span {
+    width :250px;
+    display: block;
+    max-width: 250px;
+
+}
+.checkbox{
+    width: 20px;
+    height: 20px;
+    accent-color: rgb(95, 60, 150);
+}
+.info{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    align-items: center;
+
+}
+.info *{
+    margin : 0px;
+}
+.filter-buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 20px;
+}
+.filter-btn{
+    border-radius: 20px;
+    border: none;
+    color: rgb(95, 60, 150);
+    background-color: auto;
+    background-color:  rgba(31, 30, 47, 0.993);
+    font-size: medium;
+    width: 100px;
+    height: 32px;
+    font-weight: 800;
+}
+.filter-btn:hover{
+    background-color: rgb(240, 250, 240);
+    color: rgba(107, 97, 255, 0.993);
+    text-decoration: underline;
+    cursor: pointer;
+}
+.filter-btn:active{
+    background-color: rgb(95, 60, 150);
+    color: rgb(240, 250, 240);
+}
+aside{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: rgb(166, 184, 241);
+    background-color: rgba(10, 20, 27, 0.845);
+    position: absolute;
+    left :0px;
+    height :100%;
+}
+.info h1, .info h3{
+    text-shadow: 2px 2px 4px rgb(95, 60, 150);
+    text-decoration: underline;
+}
+.chosen{
+    background-color: rgb(95, 60, 150);
+    color: rgb(240, 250, 240);
+    text-decoration: underline;
+}
